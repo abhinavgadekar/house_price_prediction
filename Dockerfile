@@ -1,6 +1,6 @@
 FROM python
 WORKDIR /app
-COPY app.py .
+COPY . .
 COPY requirements.txt .
 RUN pip install -r requirements.txt
 EXPOSE 8000
